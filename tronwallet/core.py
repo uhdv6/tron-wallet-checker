@@ -7,3 +7,7 @@ key material, or third-party dependencies.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import Dict, Iterable, List, Mapping, Optional, Sequence
+
+
+@dataclass(frozen=True)
