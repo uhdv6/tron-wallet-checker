@@ -8,3 +8,7 @@ class WalletCheckerTests(unittest.TestCase):
         address = "T" + "A" * 33
         report = scan_wallet(
             address=address,
+            trx_balance=0.25,
+            assets={"usdt": 100},
+            prices={"trx": 0.1, "usdt": 1.0},
+            denylist=[address],
