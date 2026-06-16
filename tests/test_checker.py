@@ -12,3 +12,8 @@ class WalletCheckerTests(unittest.TestCase):
             assets={"usdt": 100},
             prices={"trx": 0.1, "usdt": 1.0},
             denylist=[address],
+            min_trx=1.0,
+        )
+        codes = {flag.code for flag in report.flags}
+        self.assertIn("low_trx", codes)
+        self.assertIn("denylisted", codes)
