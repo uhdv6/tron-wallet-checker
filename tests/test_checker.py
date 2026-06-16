@@ -17,3 +17,8 @@ class WalletCheckerTests(unittest.TestCase):
         codes = {flag.code for flag in report.flags}
         self.assertIn("low_trx", codes)
         self.assertIn("denylisted", codes)
+        self.assertIn("asset_without_gas", codes)
+        self.assertEqual(report.risk_level, "high")
+        self.assertAlmostEqual(report.total_usd, 100.025)
+        self.assertEqual(report.assets, {"USDT": 100.0})
+
