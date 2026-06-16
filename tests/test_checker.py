@@ -22,3 +22,8 @@ class WalletCheckerTests(unittest.TestCase):
         self.assertAlmostEqual(report.total_usd, 100.025)
         self.assertEqual(report.assets, {"USDT": 100.0})
 
+    def test_scan_wallets_preserves_order_and_allowlist(self) -> None:
+        first = "T" + "B" * 33
+        second = "T" + "C" * 33
+        reports = scan_wallets(
+            [
