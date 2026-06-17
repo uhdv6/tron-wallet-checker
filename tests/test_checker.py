@@ -27,3 +27,7 @@ class WalletCheckerTests(unittest.TestCase):
         second = "T" + "C" * 33
         reports = scan_wallets(
             [
+                {"address": first, "trx_balance": 5, "assets": {"trx": 0}},
+                {"address": second, "trx_balance": 2, "assets": {}},
+            ],
+            allowlist=[first],
