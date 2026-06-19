@@ -31,3 +31,8 @@ class WalletCheckerTests(unittest.TestCase):
                 {"address": second, "trx_balance": 2, "assets": {}},
             ],
             allowlist=[first],
+            min_trx=1.0,
+        )
+        self.assertEqual([report.address for report in reports], [first, second])
+        self.assertEqual(reports[0].risk_level, "low")
+        self.assertIn("allowlisted", {flag.code for flag in reports[0].flags})
