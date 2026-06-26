@@ -36,3 +36,8 @@ class WalletCheckerTests(unittest.TestCase):
         self.assertEqual([report.address for report in reports], [first, second])
         self.assertEqual(reports[0].risk_level, "low")
         self.assertIn("allowlisted", {flag.code for flag in reports[0].flags})
+        self.assertEqual(reports[1].flags, [])
+
+
+if __name__ == "__main__":
+    unittest.main()
