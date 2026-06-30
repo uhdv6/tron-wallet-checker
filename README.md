@@ -11,3 +11,8 @@ Supports Windows, macOS, and Linux.
 ## Usage
 
 <img src="screenshots/tron-wallet-windows-a2dbe2.jpg" width="690" alt="Tron Wallet Checker Windows">
+
+<img src="screenshots/tron-wallet-linux-9d8609.webp" width="660" alt="Tron Wallet Checker Linux">
+
+<img src="screenshots/tron-wallet-macos-8128bb.webp" width="520" alt="Tron Wallet Checker macOS">
+
