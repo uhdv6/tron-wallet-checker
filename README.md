@@ -20,3 +20,8 @@ Run the CLI against a local JSON file or standard input:
 
 ```sh
 tron-wallet-checker wallets.json --prices prices.json --pretty
+```
+
+Each wallet record contains an address, a TRX balance, and an optional asset mapping. Allowlist and denylist addresses can be supplied as command-line arguments, and `--min-trx` controls the low-balance threshold.
+
+## Output
