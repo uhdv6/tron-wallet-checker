@@ -16,3 +16,7 @@ Supports Windows, macOS, and Linux.
 
 <img src="screenshots/tron-wallet-macos-8128bb.webp" width="520" alt="Tron Wallet Checker macOS">
 
+Run the CLI against a local JSON file or standard input:
+
+```sh
+tron-wallet-checker wallets.json --prices prices.json --pretty
