@@ -25,3 +25,7 @@ tron-wallet-checker wallets.json --prices prices.json --pretty
 Each wallet record contains an address, a TRX balance, and an optional asset mapping. Allowlist and denylist addresses can be supplied as command-line arguments, and `--min-trx` controls the low-balance threshold.
 
 ## Output
+
+![Tron Wallet Checker output summary](screenshots/tron-wallet-view1-a9278f.webp)
+
+The command emits JSON reports with normalized balances, sorted asset holdings, USD totals, risk level, and flag details. Flags cover malformed addresses, denylisted and allowlisted entries, low TRX balances, asset holdings without fee balance, and excessive asset counts.
