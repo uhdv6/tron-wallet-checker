@@ -7,3 +7,7 @@ import json
 import sys
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+
+from .core import scan_wallets
+
+
