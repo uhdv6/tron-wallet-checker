@@ -11,3 +11,7 @@ from typing import Dict, Iterable, List, Mapping, Optional, Sequence
 
 
 @dataclass(frozen=True)
+class RiskFlag:
+    code: str
+    severity: str
+    detail: str
