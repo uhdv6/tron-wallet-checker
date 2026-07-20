@@ -11,3 +11,7 @@ from typing import Any, Dict, List, Optional
 from .core import scan_wallets
 
 
+def _load_records(path: Path) -> List[Dict[str, Any]]:
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(raw, dict):
+        return [raw]
