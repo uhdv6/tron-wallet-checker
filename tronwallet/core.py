@@ -15,3 +15,8 @@ class RiskFlag:
     code: str
     severity: str
     detail: str
+
+
+@dataclass
+class AccountReport:
+    address: str
