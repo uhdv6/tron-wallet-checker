@@ -15,3 +15,8 @@ def _load_records(path: Path) -> List[Dict[str, Any]]:
     raw = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(raw, dict):
         return [raw]
+    if isinstance(raw, list):
+        return [item for item in raw if isinstance(item, dict)]
+    raise ValueError("input must be a JSON object or array of objects")
+
+
