@@ -20,3 +20,7 @@ def _load_records(path: Path) -> List[Dict[str, Any]]:
     raise ValueError("input must be a JSON object or array of objects")
 
 
+def _build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="tron-wallet-checker",
+        description="Offline Tron wallet balance, asset, and risk scanner.",
