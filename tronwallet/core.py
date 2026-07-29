@@ -20,3 +20,7 @@ class RiskFlag:
 @dataclass
 class AccountReport:
     address: str
+    trx_balance: float
+    assets: Dict[str, float] = field(default_factory=dict)
+    flags: List[RiskFlag] = field(default_factory=list)
+    total_usd: float = 0.0
