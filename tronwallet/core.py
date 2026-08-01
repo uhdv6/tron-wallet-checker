@@ -24,3 +24,7 @@ class AccountReport:
     assets: Dict[str, float] = field(default_factory=dict)
     flags: List[RiskFlag] = field(default_factory=list)
     total_usd: float = 0.0
+
+    @property
+    def risk_level(self) -> str:
+        if any(flag.severity == "high" for flag in self.flags):
