@@ -34,3 +34,7 @@ The command emits JSON reports with normalized balances, sorted asset holdings, 
 
 ```text
 pyproject.toml
+.gitignore
+tronwallet/__init__.py
+tronwallet/__main__.py
+tronwallet/core.py
