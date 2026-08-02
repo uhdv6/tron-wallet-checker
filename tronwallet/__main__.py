@@ -24,3 +24,7 @@ def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="tron-wallet-checker",
         description="Offline Tron wallet balance, asset, and risk scanner.",
+    )
+    parser.add_argument("input", nargs="?", help="JSON file with wallet records (default: stdin)")
+    parser.add_argument("--prices", help="JSON file mapping asset symbols to USD prices")
+    parser.add_argument("--allowlist", nargs="*", default=[], help="Addresses treated as trusted")
