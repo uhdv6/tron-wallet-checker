@@ -28,3 +28,7 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("input", nargs="?", help="JSON file with wallet records (default: stdin)")
     parser.add_argument("--prices", help="JSON file mapping asset symbols to USD prices")
     parser.add_argument("--allowlist", nargs="*", default=[], help="Addresses treated as trusted")
+    parser.add_argument("--denylist", nargs="*", default=[], help="Addresses flagged as high risk")
+    parser.add_argument("--min-trx", type=float, default=1.0, help="Low-balance threshold in TRX")
+    parser.add_argument("--pretty", action="store_true", help="Pretty-print JSON output")
+    return parser
