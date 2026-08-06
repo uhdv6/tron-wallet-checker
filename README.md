@@ -38,3 +38,8 @@ pyproject.toml
 tronwallet/__init__.py
 tronwallet/__main__.py
 tronwallet/core.py
+tests/__init__.py
+tests/test_checker.py
+```
+
+Local checks use only the Python standard library:
