@@ -43,3 +43,7 @@ tests/test_checker.py
 ```
 
 Local checks use only the Python standard library:
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 -m compileall -q .
