@@ -52,3 +52,7 @@ python3 -m compileall -q .
 ## Limitations
 
 Balances and prices are supplied by local input files; the tool does not query a chain or price feed. Address validation checks the expected prefix and length only, and risk flags are deterministic heuristics rather than a compliance verdict.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
