@@ -28,3 +28,8 @@ class AccountReport:
     @property
     def risk_level(self) -> str:
         if any(flag.severity == "high" for flag in self.flags):
+            return "high"
+        if any(flag.severity == "medium" for flag in self.flags):
+            return "medium"
+        return "low"
+
