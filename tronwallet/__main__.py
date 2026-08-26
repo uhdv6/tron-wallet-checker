@@ -32,3 +32,8 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--min-trx", type=float, default=1.0, help="Low-balance threshold in TRX")
     parser.add_argument("--pretty", action="store_true", help="Pretty-print JSON output")
     return parser
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    args = _build_parser().parse_args(argv)
+    if args.input:
