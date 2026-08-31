@@ -33,3 +33,7 @@ class AccountReport:
             return "medium"
         return "low"
 
+    def to_dict(self) -> Dict[str, object]:
+        return {
+            "address": self.address,
+            "trx_balance": round(self.trx_balance, 6),
