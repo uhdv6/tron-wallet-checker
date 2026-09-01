@@ -37,3 +37,7 @@ class AccountReport:
         return {
             "address": self.address,
             "trx_balance": round(self.trx_balance, 6),
+            "assets": {k: round(v, 6) for k, v in sorted(self.assets.items())},
+            "total_usd": round(self.total_usd, 2),
+            "risk_level": self.risk_level,
+            "flags": [
