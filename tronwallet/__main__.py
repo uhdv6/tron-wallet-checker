@@ -37,3 +37,7 @@ def _build_parser() -> argparse.ArgumentParser:
 def main(argv: Optional[List[str]] = None) -> int:
     args = _build_parser().parse_args(argv)
     if args.input:
+        records = _load_records(Path(args.input))
+    else:
+        records = _load_records_from_stream(sys.stdin.read())
+    prices: Optional[Dict[str, Any]] = None
