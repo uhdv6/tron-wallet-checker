@@ -45,3 +45,8 @@ def main(argv: Optional[List[str]] = None) -> int:
         prices = json.loads(Path(args.prices).read_text(encoding="utf-8"))
     reports = scan_wallets(
         records,
+        prices=prices,
+        allowlist=args.allowlist,
+        denylist=args.denylist,
+        min_trx=args.min_trx,
+    )
