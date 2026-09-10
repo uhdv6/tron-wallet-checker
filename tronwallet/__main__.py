@@ -41,3 +41,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     else:
         records = _load_records_from_stream(sys.stdin.read())
     prices: Optional[Dict[str, Any]] = None
+    if args.prices:
+        prices = json.loads(Path(args.prices).read_text(encoding="utf-8"))
+    reports = scan_wallets(
+        records,
