@@ -41,3 +41,8 @@ class AccountReport:
             "total_usd": round(self.total_usd, 2),
             "risk_level": self.risk_level,
             "flags": [
+                {"code": f.code, "severity": f.severity, "detail": f.detail}
+                for f in self.flags
+            ],
+        }
+
