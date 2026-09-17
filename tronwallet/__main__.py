@@ -54,3 +54,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     indent = 2 if args.pretty else None
     print(json.dumps(payload, indent=indent, sort_keys=False))
     return 0
+
+
+def _load_records_from_stream(text: str) -> List[Dict[str, Any]]:
+    raw = json.loads(text)
