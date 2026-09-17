@@ -50,3 +50,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         denylist=args.denylist,
         min_trx=args.min_trx,
     )
+    payload = [report.to_dict() for report in reports]
+    indent = 2 if args.pretty else None
+    print(json.dumps(payload, indent=indent, sort_keys=False))
+    return 0
