@@ -46,3 +46,7 @@ class AccountReport:
             ],
         }
 
+
+def _as_float(value: object, default: float = 0.0) -> float:
+    try:
+        return float(value)  # type: ignore[arg-type]
