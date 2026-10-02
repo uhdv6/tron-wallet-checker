@@ -59,3 +59,7 @@ def _normalize_assets(raw: Optional[Mapping[str, object]]) -> Dict[str, float]:
     if not raw:
         return assets
     for symbol, amount in raw.items():
+        qty = _as_float(amount)
+        if qty > 0:
+            assets[str(symbol).upper()] = qty
+    return assets
