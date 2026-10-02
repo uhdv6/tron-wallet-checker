@@ -54,3 +54,8 @@ def _as_float(value: object, default: float = 0.0) -> float:
         return default
 
 
+def _normalize_assets(raw: Optional[Mapping[str, object]]) -> Dict[str, float]:
+    assets: Dict[str, float] = {}
+    if not raw:
+        return assets
+    for symbol, amount in raw.items():
