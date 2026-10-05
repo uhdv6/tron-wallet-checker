@@ -58,3 +58,8 @@ def main(argv: Optional[List[str]] = None) -> int:
 
 def _load_records_from_stream(text: str) -> List[Dict[str, Any]]:
     raw = json.loads(text)
+    if isinstance(raw, dict):
+        return [raw]
+    if isinstance(raw, list):
+        return [item for item in raw if isinstance(item, dict)]
+    raise ValueError("input must be a JSON object or array of objects")
