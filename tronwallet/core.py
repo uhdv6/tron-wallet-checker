@@ -67,3 +67,8 @@ def _normalize_assets(raw: Optional[Mapping[str, object]]) -> Dict[str, float]:
 
 def _price_lookup(prices: Optional[Mapping[str, object]]) -> Dict[str, float]:
     table: Dict[str, float] = {"TRX": 0.0}
+    if prices:
+        for symbol, price in prices.items():
+            table[str(symbol).upper()] = _as_float(price)
+    return table
+
