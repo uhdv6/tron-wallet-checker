@@ -72,3 +72,7 @@ def _price_lookup(prices: Optional[Mapping[str, object]]) -> Dict[str, float]:
             table[str(symbol).upper()] = _as_float(price)
     return table
 
+
+def _detect_flags(
+    address: str,
+    trx_balance: float,
