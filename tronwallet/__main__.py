@@ -63,3 +63,7 @@ def _load_records_from_stream(text: str) -> List[Dict[str, Any]]:
     if isinstance(raw, list):
         return [item for item in raw if isinstance(item, dict)]
     raise ValueError("input must be a JSON object or array of objects")
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
