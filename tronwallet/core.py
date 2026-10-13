@@ -76,3 +76,7 @@ def _price_lookup(prices: Optional[Mapping[str, object]]) -> Dict[str, float]:
 def _detect_flags(
     address: str,
     trx_balance: float,
+    assets: Mapping[str, float],
+    allowlist: Sequence[str],
+    denylist: Sequence[str],
+    min_trx: float,
