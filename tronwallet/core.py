@@ -80,3 +80,8 @@ def _detect_flags(
     allowlist: Sequence[str],
     denylist: Sequence[str],
     min_trx: float,
+) -> List[RiskFlag]:
+    flags: List[RiskFlag] = []
+    normalized = address.strip()
+    if not normalized.startswith("T") or len(normalized) != 34:
+        flags.append(
