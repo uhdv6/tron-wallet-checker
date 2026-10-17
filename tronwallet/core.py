@@ -85,3 +85,7 @@ def _detect_flags(
     normalized = address.strip()
     if not normalized.startswith("T") or len(normalized) != 34:
         flags.append(
+            RiskFlag(
+                code="malformed_address",
+                severity="high",
+                detail="Address does not match the expected Tron base58 length and prefix.",
