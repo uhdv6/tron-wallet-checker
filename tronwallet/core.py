@@ -98,3 +98,7 @@ def _detect_flags(
                 severity="high",
                 detail="Address appears on the supplied denylist.",
             )
+        )
+    if normalized in set(allowlist):
+        flags.append(
+            RiskFlag(
