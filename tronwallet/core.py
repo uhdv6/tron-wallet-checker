@@ -102,3 +102,8 @@ def _detect_flags(
     if normalized in set(allowlist):
         flags.append(
             RiskFlag(
+                code="allowlisted",
+                severity="low",
+                detail="Address is present on the supplied allowlist.",
+            )
+        )
