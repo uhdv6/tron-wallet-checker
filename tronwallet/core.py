@@ -107,3 +107,7 @@ def _detect_flags(
                 detail="Address is present on the supplied allowlist.",
             )
         )
+    if trx_balance < min_trx:
+        flags.append(
+            RiskFlag(
+                code="low_trx",
