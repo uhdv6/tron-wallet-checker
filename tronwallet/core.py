@@ -111,3 +111,7 @@ def _detect_flags(
         flags.append(
             RiskFlag(
                 code="low_trx",
+                severity="medium",
+                detail=f"TRX balance {trx_balance:.6f} is below threshold {min_trx:.6f}.",
+            )
+        )
