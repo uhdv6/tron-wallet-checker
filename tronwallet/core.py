@@ -115,3 +115,8 @@ def _detect_flags(
                 detail=f"TRX balance {trx_balance:.6f} is below threshold {min_trx:.6f}.",
             )
         )
+    if assets and trx_balance < min_trx:
+        flags.append(
+            RiskFlag(
+                code="asset_without_gas",
+                severity="medium",
