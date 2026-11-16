@@ -120,3 +120,7 @@ def _detect_flags(
             RiskFlag(
                 code="asset_without_gas",
                 severity="medium",
+                detail="Account holds assets but its TRX balance is too low for transaction fees.",
+            )
+        )
+    if len(assets) > 25:
