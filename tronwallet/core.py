@@ -128,3 +128,8 @@ def _detect_flags(
             RiskFlag(
                 code="asset_sprawl",
                 severity="low",
+                detail=f"Account holds {len(assets)} distinct assets.",
+            )
+        )
+    return flags
+
