@@ -124,3 +124,7 @@ def _detect_flags(
             )
         )
     if len(assets) > 25:
+        flags.append(
+            RiskFlag(
+                code="asset_sprawl",
+                severity="low",
