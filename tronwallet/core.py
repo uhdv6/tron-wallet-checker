@@ -133,3 +133,7 @@ def _detect_flags(
         )
     return flags
 
+
+def scan_wallet(
+    address: str,
+    trx_balance: object = 0.0,
