@@ -137,3 +137,7 @@ def _detect_flags(
 def scan_wallet(
     address: str,
     trx_balance: object = 0.0,
+    assets: Optional[Mapping[str, object]] = None,
+    prices: Optional[Mapping[str, object]] = None,
+    allowlist: Optional[Iterable[str]] = None,
+    denylist: Optional[Iterable[str]] = None,
