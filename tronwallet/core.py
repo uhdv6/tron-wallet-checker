@@ -150,3 +150,7 @@ def scan_wallet(
     flags = _detect_flags(
         address,
         balance,
+        normalized_assets,
+        list(allowlist or []),
+        list(denylist or []),
+        min_trx,
