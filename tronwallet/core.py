@@ -141,3 +141,8 @@ def scan_wallet(
     prices: Optional[Mapping[str, object]] = None,
     allowlist: Optional[Iterable[str]] = None,
     denylist: Optional[Iterable[str]] = None,
+    min_trx: float = 1.0,
+) -> AccountReport:
+    """Build an offline report for a single Tron address."""
+    balance = _as_float(trx_balance)
+    normalized_assets = _normalize_assets(assets)
