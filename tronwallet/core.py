@@ -146,3 +146,7 @@ def scan_wallet(
     """Build an offline report for a single Tron address."""
     balance = _as_float(trx_balance)
     normalized_assets = _normalize_assets(assets)
+    price_table = _price_lookup(prices)
+    flags = _detect_flags(
+        address,
+        balance,
