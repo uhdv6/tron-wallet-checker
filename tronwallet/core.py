@@ -154,3 +154,8 @@ def scan_wallet(
         list(allowlist or []),
         list(denylist or []),
         min_trx,
+    )
+    total = balance * price_table.get("TRX", 0.0)
+    for symbol, qty in normalized_assets.items():
+        total += qty * price_table.get(symbol, 0.0)
+    return AccountReport(
