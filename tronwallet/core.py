@@ -159,3 +159,7 @@ def scan_wallet(
     for symbol, qty in normalized_assets.items():
         total += qty * price_table.get(symbol, 0.0)
     return AccountReport(
+        address=address.strip(),
+        trx_balance=balance,
+        assets=normalized_assets,
+        flags=flags,
