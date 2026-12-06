@@ -163,3 +163,7 @@ def scan_wallet(
         trx_balance=balance,
         assets=normalized_assets,
         flags=flags,
+        total_usd=total,
+    )
+
+
