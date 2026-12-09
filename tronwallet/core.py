@@ -167,3 +167,8 @@ def scan_wallet(
     )
 
 
+def scan_wallets(
+    records: Iterable[Mapping[str, object]],
+    prices: Optional[Mapping[str, object]] = None,
+    allowlist: Optional[Iterable[str]] = None,
+    denylist: Optional[Iterable[str]] = None,
