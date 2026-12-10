@@ -172,3 +172,7 @@ def scan_wallets(
     prices: Optional[Mapping[str, object]] = None,
     allowlist: Optional[Iterable[str]] = None,
     denylist: Optional[Iterable[str]] = None,
+    min_trx: float = 1.0,
+) -> List[AccountReport]:
+    """Scan a sequence of wallet mappings and return reports in input order."""
+    reports: List[AccountReport] = []
