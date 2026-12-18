@@ -176,3 +176,7 @@ def scan_wallets(
 ) -> List[AccountReport]:
     """Scan a sequence of wallet mappings and return reports in input order."""
     reports: List[AccountReport] = []
+    for record in records:
+        reports.append(
+            scan_wallet(
+                address=str(record.get("address", "")),
