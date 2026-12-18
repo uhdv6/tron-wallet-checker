@@ -180,3 +180,8 @@ def scan_wallets(
         reports.append(
             scan_wallet(
                 address=str(record.get("address", "")),
+                trx_balance=record.get("trx_balance", 0.0),
+                assets=record.get("assets"),  # type: ignore[arg-type]
+                prices=prices,
+                allowlist=allowlist,
+                denylist=denylist,
