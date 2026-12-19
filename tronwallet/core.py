@@ -185,3 +185,7 @@ def scan_wallets(
                 prices=prices,
                 allowlist=allowlist,
                 denylist=denylist,
+                min_trx=min_trx,
+            )
+        )
+    return reports
